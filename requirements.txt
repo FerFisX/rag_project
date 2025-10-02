@@ -1,0 +1,7 @@
+openai 
+torch
+transformers
+cromadb
+streamlit
+pypdf2
+langchain_community
